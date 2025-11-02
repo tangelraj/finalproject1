@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Pricing Table</title>
+  <style>
+    /* === RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* === NAVBAR === */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #007bff;
+  padding: 15px 40px;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.nav-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #dfefff;
+}
+
+/* === HERO SECTION === */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #e3f2ff, #eef3ff);
+  box-shadow: inset 0 -2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  color: #222;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-top: 10px;
+  color: #555;
+}
+
+/* === PRICING SECTION === */
+.pricing-section {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.pricing-section h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+/* === CARD STYLES === */
+.pricing-card {
+  border-radius: 12px;
+  width: 300px;
+  padding: 35px 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+/* Gradient backgrounds */
+.basic {
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+}
+
+.standard {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+.premium {
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+/* Hover animation */
+.pricing-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* Featured (middle) card border highlight */
+.featured {
+  border: 2px solid #fff;
+}
+
+/* === CARD CONTENT === */
+.pricing-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.6rem;
+}
+
+.price {
+  font-size: 2rem;
+  margin: 15px 0;
+}
+
+.price span {
+  font-size: 1rem;
+  color: #f0f0f0;
+}
+
+.pricing-card ul {
+  list-style: none;
+  margin: 20px 0;
+}
+
+.pricing-card ul li {
+  margin: 10px 0;
+  color: #f7f7f7;
+}
+
+/* === BUTTON === */
+.pricing-card button {
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #333;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.pricing-card button:hover {
+  background-color: #fff;
+  transform: scale(1.05);
+}
+
+/* === FOOTER === */
+footer {
+  text-align: center;
+  padding: 25px 0;
+  background: #007bff;
+  color: #fff;
+  margin-top: 60px;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+  .pricing-card {
+    width: 80%;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR ===== -->
+  <nav class="navbar">
+    <div class="nav-logo">MyCompany</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <header class="hero">
+    <h1>Choose the Perfect Plan for You</h1>
+    <p>Simple, transparent pricing that grows with you.</p>
+  </header>
+
+  <!-- ===== PRICING SECTION ===== -->
+  <section id="pricing" class="pricing-section">
+    <h2>Our Pricing Plans</h2>
+
+    <div class="pricing-container">
+      
+      <!-- Basic Plan -->
+      <div class="pricing-card basic">
+        <h3>Basic</h3>
+        <p class="price">$9<span>/month</span></p>
+        <ul>
+          <li>5 GB Storage</li>
+          <li>10 Projects</li>
+          <li>Email Support</li>
+        </ul>
+        <button>Choose Plan</button>
+      </div>
+
+      <!-- Standard Plan -->
+      <div class="pricing-card standard featured">
+        <h3>Standard</h3>
+        <p class="price">$19<span>/month</span></p>
+        <ul>
+          <li>50 GB Storage</li>
+          <li>50 Projects</li>
+          <li>Priority Support</li>
+        </ul>
+        <button>Choose Plan</button>
+      </div>
+
+      <!-- Premium Plan -->
+      <div class="pricing-card premium">
+        <h3>Premium</h3>
+        <p class="price">$29<span>/month</span></p>
+        <ul>
+          <li>200 GB Storage</li>
+          <li>Unlimited Projects</li>
+          <li>24/7 Support</li>
+        </ul>
+        <button>Choose Plan</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 MyCompany. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
